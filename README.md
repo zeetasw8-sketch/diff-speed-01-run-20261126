@@ -26,3 +26,13 @@ answers each case with `run`, and writes `/output/answers.json`.
 Verified against the reference on the kit's practice set and on 12 further
 cases drawn from fresh seeds with the kit's own generator: identical answers
 on every case, at roughly a third of the reference's time on this machine.
+
+## Verification
+
+- Kit practice set: all 4 cases identical to the reference answers
+  (`grade-local --driver process`: cases_passed 4/4, passed 1).
+- 12 further cases drawn from fresh seeds with the kit's own generator:
+  identical to the reference on every case (16/16 total).
+- Speed on this machine (Node 24, same process): the 4 practice cases
+  take ~0.35–0.45 s with this entry against ~1.4–1.9 s for the house
+  baseline — roughly 3–4x faster.
